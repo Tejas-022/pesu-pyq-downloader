@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "PESU PYQ Downloader",
+  "version": "1.2.0",
+  "description": "Find, download and merge PES University library question papers (PYQs) into one PDF.",
+  "permissions": [],
+  "host_permissions": ["http://library.pes.edu/*", "https://library.pes.edu/*", "http://*/*", "https://*/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["http://library.pes.edu/*", "https://library.pes.edu/*"],
+      "js": ["lib/pdf-lib.min.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": { "default_title": "Open PESU Library search" }
+}
