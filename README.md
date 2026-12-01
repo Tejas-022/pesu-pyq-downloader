@@ -32,6 +32,9 @@ Works in Chrome, Edge and Brave.
 - When you're signed in, each result links straight to its PDF (`digital/qp/….pdf`), which the extension fetches.
 - PDFs are merged in the browser with [pdf-lib](https://pdf-lib.js.org/). No server is involved, and your credentials are never read or stored.
 
+## Privacy
+PESU PYQ Downloader collects no personal data. It doesn't read, store or send your library password. It has no analytics and no external servers, and it talks only to `library.pes.edu`. Downloaded papers are merged locally in your browser and saved to your computer.
+
 ## Notes
 - This is for personal study use by PESU students with library access. Please don't hammer the library server; the extension waits briefly between downloads.
 - If a download fails, a **Save debug info** button appears. Open an issue with that file.
