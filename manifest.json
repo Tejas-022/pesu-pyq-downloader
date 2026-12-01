@@ -1,17 +1,41 @@
 {
   "manifest_version": 3,
   "name": "PESU PYQ Downloader",
-  "version": "1.2.0",
-  "description": "Find, download and merge PES University library question papers (PYQs) into one PDF.",
+  "version": "1.2.1",
+  "description": "Search, download and merge PES University library question papers (PYQs) into one PDF, filtered by year, batch and course code.",
   "permissions": [],
-  "host_permissions": ["http://library.pes.edu/*", "https://library.pes.edu/*", "http://*/*", "https://*/*"],
-  "background": { "service_worker": "background.js" },
+  "host_permissions": [
+    "http://library.pes.edu/*",
+    "https://library.pes.edu/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
   "content_scripts": [
     {
-      "matches": ["http://library.pes.edu/*", "https://library.pes.edu/*"],
-      "js": ["lib/pdf-lib.min.js", "content.js"],
+      "matches": [
+        "http://library.pes.edu/*",
+        "https://library.pes.edu/*"
+      ],
+      "js": [
+        "lib/pdf-lib.min.js",
+        "content.js"
+      ],
       "run_at": "document_idle"
     }
   ],
-  "action": { "default_title": "Open PESU Library search" }
+  "action": {
+    "default_title": "Open PESU Library search",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
 }
